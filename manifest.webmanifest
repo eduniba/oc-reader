@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Page reader",
-  "short_name": "Page reader",
+  "name": "OC Reader", 
+  "short_name": "OC Reader",
   "description": "Read-only viewer for .ocpg and .ocnb files",
   "start_url": "./",
   "scope": "./",
