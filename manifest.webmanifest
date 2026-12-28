@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "OC Reader", 
+  "name": "OC Reader",
   "short_name": "OC Reader",
   "description": "Read-only viewer for .ocpg and .ocnb files",
   "start_url": "./",

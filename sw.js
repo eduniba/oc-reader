@@ -1,4 +1,4 @@
-const CACHE = 'page-reader-52f6f0035451';
+const CACHE = 'page-reader-90517b0f6c59';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'icon-180.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
